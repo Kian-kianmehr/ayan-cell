@@ -10,7 +10,9 @@
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
     "noEmit": true,
-    "strict": true
+    "strict": true,
+    "composite": true,
+    "types": ["node"]
   },
   "include": ["vite.config.ts"]
 }
